@@ -2,7 +2,7 @@
 
 <img src="app/icon.svg" alt="Al-Nahrain logo" width="96" height="96" />
 
-# Al-Nahrain · النهرين
+#  Al-Nahrain · النهرين
 
 **One platform for a food wholesale company: batch stock, orders, delivery, debts and payments.**
 
